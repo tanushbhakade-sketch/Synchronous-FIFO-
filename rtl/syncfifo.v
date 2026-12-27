@@ -28,8 +28,10 @@ module sync_fifo #(parameter FIFO_WIDTH = 8, FIFO_DEPTH = 8)
      always@(posedge clk or posedge rst)
        begin
          if(rst)
+           begin
            FIFO_Rd_data <= 0;
            rd_ptr <= 0;
+           end
          else if(en && FIFO_Rd_en && !empty)
            begin
              FIFO_Rd_data <= mem[rd_ptr[FIFO_DEPTH_LOG - 1:0]];
