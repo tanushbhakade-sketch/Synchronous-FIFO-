@@ -1,4 +1,4 @@
-`timescale 100ns/1ps
+`timescale 1ns/1ps
 
 module tb_sync_fifo();
     parameter FIFO_WIDTH = 8;
