@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module sync_fifo #(parameter FIFO_WIDTH = 8, FIFO_DEPTH = 8)
   (input clk,
    input rst,
